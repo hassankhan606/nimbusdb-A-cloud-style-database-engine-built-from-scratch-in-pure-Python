@@ -60,7 +60,7 @@ nimbusdb/
 ## Installation
 
 ```bash
-git clone <your-repo-url> nimbusdb
+git clone <https://github.com/hassankhan606/nimbusdb-A-cloud-style-database-engine-built-from-scratch-in-pure-Python.git> nimbusdb
 cd nimbusdb
 pip install -r requirements.txt
 pip install -e .          # installs `nimbusdb` and `nimbusdb-server` CLI commands
