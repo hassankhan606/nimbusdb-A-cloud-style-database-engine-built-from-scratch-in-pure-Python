@@ -1,0 +1,11 @@
+# NimbusDB core has ZERO third-party runtime dependencies -- it is built
+# entirely on the Python standard library (socket, threading, pickle,
+# struct, bisect, hashlib, etc.) so the internals are fully visible and
+# hackable. This is intentional for an educational systems project.
+
+# --- Development / testing dependencies ---
+pytest>=7.4
+pytest-cov>=4.1
+black>=24.0
+flake8>=7.0
+mypy>=1.8
